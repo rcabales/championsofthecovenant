@@ -13,7 +13,7 @@ import {
   X,
 } from 'lucide-react'
 
-const DAVID_IMAGE = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/David%20-%20standard%20-%20illustrationImage%281%29-DnSP09daNTLZ0RGngSL9TYvBDMmMxy.png'
+const DAVID_IMAGE = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/David%20-%20standard%20-%20illustrationImage%283%29-syYhV0JE4sr8LKwAZ4Nh7doZmn51BY.png'
 const MAIN_LOGO = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Champions%20of%20the%20Covenant%20logo%20-%20AI%20Image%20board%282%29-ll1Y058daS9xZsrFbv1xs0sRvj4uoJ.png'
 const FOOTER_LOGO = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Testament%20Studio%20Logo%20-%20AI%20Image%20board-QEd7l4kY2PkPJA9KHU5jJUr7BeXtPZ.png'
 
