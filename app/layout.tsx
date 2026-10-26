@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'David | Champions of the Covenant',
-  description: 'Discover the courage, faith, and story of David — the shepherd who defeated a giant.',
+title: 'Champions of the Covenant',
+description: 'Explore Bible champions and discover stories of courage, faith, and covenant.',
   generator: 'v0.app',
   icons: {
     icon: [
